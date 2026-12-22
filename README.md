@@ -10,7 +10,7 @@ Command-line to-do list app in [ToDo_App/main.py](ToDo_App/main.py). Todos are s
 ```
 ToDo_App/
   main.py              # command loop (add, show, edit, complete, exit)
-  Utilities/
+  utilities/
     functions.py       # get_todos() and write_todos() helpers
   todos.txt            # saved todos
 ```
@@ -40,7 +40,7 @@ Works from any folder: `functions.py` builds the `todos.txt` path from its own l
 3. `show` reads the file and prints items with `enumerate`.
 4. `edit` and `complete` parse the number, then modify the list and rewrite the file.
 5. `try/except` handles bad numbers (`ValueError`) and out-of-range indexes (`IndexError`).
-6. Modularization: file reading and writing moved out of `main.py` into `Utilities/functions.py`. `get_todos(filepath)` and `write_todos(todos, filepath)` take a file path argument that defaults to `TODOS_FILE`, so `main.py` just calls `functions.get_todos()` and `functions.write_todos(todos)`.
+6. Modularization: file reading and writing moved out of `main.py` into `utilities/functions.py`. `get_todos(filepath)` and `write_todos(todos, filepath)` take a file path argument that defaults to `TODOS_FILE`, so `main.py` just calls `functions.get_todos()` and `functions.write_todos(todos)`.
 7. Unknown input prints "Command is not valid."; `exit` breaks the loop.
 
 ### Other folders
