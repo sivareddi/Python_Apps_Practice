@@ -46,5 +46,18 @@ Works from any folder: `functions.py` builds the `todos.txt` path from its own l
 ### Other folders
 
 - `ToDo_App/Bonus` - extra Python exercises (lists, comprehensions, classes, inheritance).
-- `ToDo_App/Experiments` - small experiments (file writing, while loops, match/case).
+- `ToDo_App/Experiments` - small experiments (file writing, while loops, match/case, standard library modules).
+- `ToDo_App/utilities` - reusable helper modules (`functions.py`, `parser.py`, `converter.py`).
 - `ToDo_App/files` - sample text files.
+
+### Standard library modules used
+
+Small programs in `ToDo_App/Experiments`:
+
+| Module | Program | What it does |
+|--------|---------|--------------|
+| `csv` | `exp_csvmodule.py` | Reads `weather.csv` and prints the temperature for a city you type |
+| `glob` | `exp_globmodule.py` | Finds all `.txt` files in the `files` folder and prints their contents in upper case |
+| `webbrowser` | `exp_webbrowsermodule.py` | Opens a Google search for the term you type |
+
+Note: the `csv` and `glob` programs use paths relative to the current folder (`Experiments\weather.csv`, `Files\*.txt`), so run them from `ToDo_App`, for example `python Experiments\exp_csvmodule.py`.

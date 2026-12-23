@@ -1,6 +1,7 @@
 from pathlib import Path
+FILENAME = "todos.txt"
 
-TODOS_FILE = Path(__file__).resolve().parent.parent/"todos.txt"
+TODOS_FILE = Path(__file__).resolve().parent.parent/FILENAME
 
 def get_todos(filepath=TODOS_FILE):
     """ Read a text file and return the list of
