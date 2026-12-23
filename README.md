@@ -59,5 +59,3 @@ Small programs in `ToDo_App/Experiments`:
 | `csv` | `exp_csvmodule.py` | Reads `weather.csv` and prints the temperature for a city you type |
 | `glob` | `exp_globmodule.py` | Finds all `.txt` files in the `files` folder and prints their contents in upper case |
 | `webbrowser` | `exp_webbrowsermodule.py` | Opens a Google search for the term you type |
-
-Note: the `csv` and `glob` programs use paths relative to the current folder (`Experiments\weather.csv`, `Files\*.txt`), so run them from `ToDo_App`, for example `python Experiments\exp_csvmodule.py`.
