@@ -59,3 +59,15 @@ Small programs in `ToDo_App/Experiments`:
 | `csv` | `exp_csvmodule.py` | Reads `weather.csv` and prints the temperature for a city you type |
 | `glob` | `exp_globmodule.py` | Finds all `.txt` files in the `files` folder and prints their contents in upper case |
 | `webbrowser` | `exp_webbrowsermodule.py` | Opens a Google search for the term you type |
+
+
+### JSON quiz
+
+`ToDo_App/Bonus/quiz_based_on_jsonfile.py` is a quiz that loads its questions from `ToDo_App/files/questions.json`.
+
+- `json.loads()` turns the file text into a list of Python dictionaries.
+- Each question has `question_text`, `alternatives` and `correct_answer` (1-based number).
+- The program asks each question, stores your choice as `user_answer`, then compares it with `correct_answer` and prints your score.
+- It only reads the JSON file for now. Writing JSON (`json.dump`) is not used yet.
+
+Run: `python ToDo_App/Bonus/quiz_based_on_jsonfile.py`
