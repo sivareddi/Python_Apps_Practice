@@ -1,13 +1,15 @@
 import csv
-import sys
+#import sys
 from pathlib import Path
 
-sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
+#sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 
 # Add the ToDo_App folder to the import path, so this works from any location
 #sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 
-with open(r"Experiments\weather.csv", 'r') as file_reader:
+file_path = Path(__file__).resolve().parent.parent/"Experiments"
+
+with open(file_path/"weather.csv", 'r') as file_reader:
     data = list(csv.reader(file_reader))
 
 print(data)
@@ -22,7 +24,7 @@ for row in data[1:]:
         print(f"{city_input.title()} temperature is {row[1]}")
         break        
     else:
-        if count == data_length:
+        if count == (data_length - 1):
             print("City is not present in the list")
     
         
